@@ -1,0 +1,15 @@
+services:
+  wordpress:
+    image: wordpress:latest
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: jszz7n.h.filess.io:3306
+      WORDPRESS_DB_USER: nexora_playcenter
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+      WORDPRESS_DB_NAME: nexora_playcenter
+    volumes:
+      - wp_data:/var/www/html
+
+volumes:
+  wp_data:
