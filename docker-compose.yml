@@ -6,7 +6,7 @@ services:
     environment:
       WORDPRESS_DB_HOST: jszz7n.h.filess.io:3306
       WORDPRESS_DB_USER: nexora_playcenter
-      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD}
+      WORDPRESS_DB_PASSWORD: 2579d30575d2d571d4a07aebc82fee20da7d4d0d
       WORDPRESS_DB_NAME: nexora_playcenter
     volumes:
       - wp_data:/var/www/html
